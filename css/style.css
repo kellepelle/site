@@ -1,0 +1,259 @@
+@font-face {
+    font-family: Montserrat-Bold;
+    src: url(../fonts/Montserrat/Montserrat-Bold.ttf);
+}
+@font-face {
+    font-family: Montserrat-Regular;
+    src: url(../fonts/Montserrat/Montserrat-Regular.ttf);
+}
+@font-face {
+    font-family: Couture-Bold;
+    src: url(../fonts/CoutureBold/couture-bld.otf);
+}
+@font-face {
+    font-family: PTSerif;
+    src: url(../fonts/PTSerif/PT_Serif-Web-Regular.ttf);
+}
+@font-face {
+    font-family: QuiteChocolatey;
+    src: url(../fonts/QuiteChocolatey/Quite\ Chocolatey.ttf);
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    width: 1200px;
+    margin: 0 auto;
+}
+.topblock {
+    height: 688px;
+    padding: 0 105px;
+    background-image: url(../img/Background.png);
+}
+.shapka {
+    display: flex;
+    justify-content: space-between;
+}
+.nav {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 18px;
+    font-family: Montserrat-Regular;
+    color: rgb(255, 255, 255);
+    text-transform: uppercase;
+}
+a.Button__nav {
+    color: white;
+    text-decoration: none;
+    margin: 68px 16px 147px;
+}
+a.Button__nav:hover {
+    color: rgb(255, 255, 255);
+    background-color: #130e27;
+    border: 10px solid #130e27;
+    border-radius: 10%;
+    margin: 58px 6px 137px;
+}
+a.Button__nav:active {
+    color: rgb(255, 255, 255);
+    background-color: #130e27;
+    border: 10px solid #130e27;
+    border-radius: 10%;
+    margin: 58px 6px 137px; 
+}
+.logo {
+    font-family: QuiteChocolatey;
+    color: white;
+    font-size: 64px;
+    line-height: 24px;
+    padding-top: 68px;
+}
+.sell__your1 {
+    font-family: Montserrat-Bold;
+    font-size: 90px;
+    color: #130e27;
+    line-height: 80px;
+    text-transform: uppercase;
+    font-stretch: 20%;
+}
+.sell__your2 {
+    font-family: Montserrat-Bold;
+    font-size: 90px;
+    color: white;
+    line-height: 80px;
+    text-transform: uppercase;
+    font-stretch: 20%;
+    margin-bottom: 50px;
+}
+.text__wight {
+    font-size: 20px;
+    font-family: PTSerif;
+    color: rgb(255, 255, 255);
+    line-height: 28px;
+    font-stretch: 20%;
+    max-width: 463px;
+}
+.our__services {
+    font-size: 50px;
+    font-family: Couture-Bold;
+    line-height: 80px;
+    font-stretch: 20%;
+    padding-top: 47px;
+    padding: 47px 105px 0 105px;
+}
+.red {
+    color: rgb(198, 35, 20);
+}
+.black {
+    color: #130e27;
+}
+.item__ourservices {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    font-family: PTSerif;
+    color: rgb(22, 22, 22);
+    line-height: 28px;
+    text-align: center;
+    margin-top: 100px;
+}
+.item {
+    align-content: end;
+}
+.item__text {
+    max-width: 180px;
+    margin-top: 45px;
+    transform: scaleX(0.8);
+}
+.our__story {
+    display: flex;
+    justify-content: space-between;
+    height: 100%;
+    background-color: #130e27;
+    margin: 73px 0 0 0;
+    height: 120px;
+    align-items: center;
+    padding: 0 105px 0 45px;
+}
+.ourstory__text {
+    font-size: 20px;
+    font-family: PTSerif;
+    color: rgb(255, 255, 255);
+    line-height: 28px;
+    transform: scaleX(0.8);
+    max-width: 800px;
+    text-align: left;
+    padding-right: 0;
+}
+a.button__hover {
+    font-size: 20px;
+    font-family: PTSerif;
+    color: rgb(255, 255, 255);
+    line-height: 28px;
+    text-transform: uppercase;
+    background-color: rgb(198, 35, 20);
+    border-radius: 5px;
+    height: 67px;
+    width: 272px;
+    text-decoration: none;
+    text-align: center;
+    align-content: center;
+}
+a.button__hover:hover {
+    font-size: 20px;
+    font-family: PTSerif;
+    color: rgb(255, 255, 255);
+    line-height: 28px;
+    text-transform: uppercase;
+    color: #130e27;
+    border-radius: 5px;
+    height: 67px;
+    width: 272px;
+    text-decoration: none;
+}
+.pricing {
+    background-color: #efefef;
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+h2.pricing__title {
+    font-size: 50px;
+    font-family: Montserrat-Bold;
+    color: rgb(19, 14, 39);
+    line-height: 28px;
+    text-align: center;
+    text-transform: uppercase;
+    padding-bottom: 65px;
+}
+h3.pricing__title {
+    font-size: 60px;
+    font-family: Montserrat-Bold;
+    color: #c62314;
+    line-height: 80px;
+    text-transform: uppercase;
+    font-stretch: 20%;
+    margin: 10px 0;
+}
+.pricing__cards {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 105px;
+}
+.card {
+    width: 316px;
+    height: 386px;
+    background-color: #fff;
+    text-align: center;
+    padding-top: 35px;
+    border-radius: 5px;
+}
+.pricing__text {
+    font-size: 22px;
+    font-family: PTSerif;
+    color: rgb(22, 22, 22);
+    line-height: 28px;
+    text-align: center;
+    transform: scaleX(0.9);
+}
+.pricing__button {
+    font-family: Montserrat;
+    width: 205px;
+    height: 50px;
+    background-color: #130e27;
+    font-size: 22px;
+    transform: scaleX(0.9);
+    text-transform: uppercase;
+    color: #ffffff;
+    border-radius: 4px;
+    border: 1px solid #130e27;
+    cursor: pointer;
+    margin-top: 20px;
+}
+.pricing__button:hover {
+    background-color: #c62314;
+    border: 1px solid #c62314;
+    margin-top: 20px;
+}
+.all__rights {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 105px 0 65px;
+    height: 187px;
+    background-color: #130e27;
+}
+.all__right__text {
+    font-size: 20px;
+    font-family: PTSerif;
+    color: rgb(255, 255, 255);
+    transform: scaleX(0.8);
+}
+.logo__all__right {
+    font-family: QuiteChocolatey;
+    color: rgb(198, 35, 20);
+    font-size: 64px;
+    line-height: 24px;
+    padding-top: 10px;
+}
